@@ -1,6 +1,45 @@
 
 { 
 
+"Frosted Knight": {
+        "Type": "AOE + more soon...",
+        "Image": "rbxassetid://80113894141996",
+        "Rarity": "Nightmare",
+        "PlacePrice": 200,
+        "Max": 50,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.3,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 50,
+                "Damage": 60000,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 6000,
+                "Range": 62,
+                "Damage": 85000,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 7500,
+                "Range": 70,
+                "Damage": 195000,
+                "Cooldown": 0.01
+            },
+            {
+                "Price": 15000,
+                "Range": 95,
+                "Damage": 350000,
+                "Cooldown": 0.005
+            }
+        ]
+   },
 "Octo Mangle": {
         "Type": "AOE",
         "Image": "rbxassetid://111879754524654",
